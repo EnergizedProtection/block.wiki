@@ -1,0 +1,6 @@
+# What is Energized Protection - block?
+Energized Protection **_block_** Lists are basically blacklist files to block access to domains. Our system consolidates several filters, containing domains that serve ads, tracking scripts and malware; and merges them into couple of protection packs with duplicates and dead/inactive domains removed. We use our own sources and multiple reputable sources to create protection packs that prevents your system from connecting to web annoyances.
+
+We provide our protection packs in multiple formats to make our service usable with almost all the devices available. The content of this project itself is licensed under the [MIT](https://github.com/EnergizedProtection/block/blob/master/LICENSE) license, and the underlying source code used to format and display that content is licensed under the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) license.
+
+You may visit the Energized Protection website [https://energized.pro](https://energized.pro).
