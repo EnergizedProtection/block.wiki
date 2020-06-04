@@ -15,6 +15,6 @@ Welcome to the block wiki!
 Documentation, guides, and help topics for our users, developers, and project supporters. Covers installing, using, issues, and everything you need to make the most of our services.
 
 * [Getting started with block](Getting-Started)
-* [OS-specific installation guides](Getting-Started$installation)
+* [OS-specific installation guides](Getting-Started#installation)
 
 <hr />
