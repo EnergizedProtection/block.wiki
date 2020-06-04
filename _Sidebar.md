@@ -24,10 +24,6 @@
   - [Maintain blacklist]()
   - [How our scripts work]()
   - [Building from sources]()
-- [Team]()
-  - **_Team Boltz_**
-    - [@AdroitAdorKhan - _Project Lead_]()
-    - [Avinash - _Developer_]()
-    - [badmojr - _Maintainer_]()
+- [Meet the Team]()
 - [F.A.Q]()
 - [Planned Features]()
