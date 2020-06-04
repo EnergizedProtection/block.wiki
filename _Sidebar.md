@@ -1,2 +1,3 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
+  - [Installation](Getting-Started#installation)
