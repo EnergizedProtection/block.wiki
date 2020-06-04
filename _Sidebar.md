@@ -1,3 +1,4 @@
+# Navigate
 - [Home](Home)
 - [Getting Started](Getting-Started)
   - [About block](Getting-Started#what-is-energized-protection---block)
