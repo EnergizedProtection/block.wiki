@@ -4,7 +4,7 @@
   - [About block](Getting-Started#what-is-energized-protection---block)
   - [Configuration](Configuration)
     - [Windows](Configuration#windows)
-    - [Magisk module](Configuration#magisk-module)
+    - [Magisk](Configuration#magisk)
   - [Installation](Installation)
     - [Windows](Windows)
     - [~~macOS~~]()
