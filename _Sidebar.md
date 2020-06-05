@@ -6,7 +6,7 @@
     - [Windows](Configuration#windows)
     - [Magisk module](Configuration#magisk-module)
   - [Installation](Installation)
-    - [Windows](windows)
+    - [Windows](Windows)
     - [macOS]()
     - [Linux]()
     - [Android]()
