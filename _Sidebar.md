@@ -2,7 +2,7 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
   - [About block](Getting-Started#what-is-energized-protection---block)
-  - [Configuration]()
+  - [Configuration](Configuration)
     - [Windows]()
     - [Magisk module]()
   - [Installation](Getting-Started#installation)
