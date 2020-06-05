@@ -16,6 +16,7 @@ Documentation, guides, and help topics for our users, developers, and project su
 
 * [Getting started with block](Getting-Started)
 * [OS-specific installation guide](Installation)
+* [Use Energized Protection on Android](Android)
 * [Find domain to add in the blocklist]()
 * [Find domain to unblock from the blocklist]()
 
