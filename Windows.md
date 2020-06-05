@@ -38,7 +38,7 @@ _*Download any of the softwares to progress with the installation guide._
 ---
 
 ### SwitchHosts
-#### First Setup
+#### Setup
 - Download the software and install.
 - Open the software with administrator privilege.
 - Now add the source of the pack -
