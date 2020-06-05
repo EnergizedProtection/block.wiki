@@ -12,7 +12,10 @@ There are few prerequisites on OS specific setup. You must need to setup them pr
 - In **_Value data_** type `2`(Enable)/`3`(Manual)/`4`(Disable) DNS Client Service.
 - Reboot your PC once.
 
-## Magisk Module
+## Magisk
+### Systemless Hosts
+#### Enable the systemless hosts in `Magisk Manager` > `Settings` > tap `Systemless hosts` and reboot.
+
 ### Busybox
 > Magisk users below v20.4 must need to install the Busybox for Android NDK module first, to use our Energized Protection Magisk Module.
 #### Magisk 20.4+ users won't have to use any separate busybox. Our module will use the default built-in busybox of Magisk.
