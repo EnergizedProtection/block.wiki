@@ -15,8 +15,8 @@ Welcome to the block wiki!
 Documentation, guides, and help topics for our users, developers, and project supporters. Covers installing, using, issues, and everything you need to make the most of our services.
 
 * [Getting started with block](Getting-Started)
-* [OS-specific installation guide](Installation)
-* [Use Energized Protection on Android](Android)
+* [OS-specific installation guide](Installation-and-Usage)
+* [Use Energized Protection on android](Android)
 * [Find domain to add in the blocklist]()
 * [Find domain to unblock from the blocklist]()
 
