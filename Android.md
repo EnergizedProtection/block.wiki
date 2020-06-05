@@ -24,7 +24,7 @@ _*Download any of the apps to progress with the non-root setup guide._
 - Choose a protection pack or extension and copy its `DOMAIN LIST` link from [Github](https://github.com/EnergizedProtection/block#formats) or [Web](https://block.energized.pro/).
 - Open the app and slide open or tap the menu bar.
 - Go to `Ad blocking` > `Hosts Lists` > tap `Add a new host list` 
-  - Paste the URL of the link you copied earlier, in the box.
+  - Paste the `DOMAIN LIST` link you copied earlier, in the box.
   - Tap `Continue` > add a name in the `Name` box > tap `Continue` again.
 - Now check the `Hosts Lists`, your newly added list will be visible.
 
@@ -46,7 +46,7 @@ _*Download any of the apps to progress with the non-root setup guide._
 - Tap the edit key on right of the `<new>   <new>` line.
   - A new `Edit filter` panel will pop up
   - Add the name of the pack/extension in the `Name` box.
-  - Paste the URL of the pack/extension you copied earlier, in the `URL` box.
+  - Paste `DOMAIN LIST` link you copied earlier, in the `URL` box.
   - Mark the `Active` box and tap `ok`.
 - Now go back to main screen and tap `RESTART` button.
 
@@ -87,6 +87,6 @@ _*Download any of the apps to progress with the root setup guide._
 
 _*If you are using the latest Magisk and systemless hosts is enabled, you won't have to reboot. Know how to enable [here](Configuration#systemless-hosts)._
 <br>
-_**If you are using other root method, you have to reboot everytime after applying or modifying the hosts._
+_*If you are using other root method, you have to reboot everytime after applying or modifying the hosts._
 
-  
+---
