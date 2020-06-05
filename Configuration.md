@@ -14,6 +14,7 @@ There are few prerequisites on OS specific setup. You must need to setup them pr
 
 ## Magisk
 ### Systemless Hosts
+> Enable systemless hosts to experience hosts modifying wihtout rebooting everytime.
 #### Enable the systemless hosts in `Magisk Manager` > `Settings` > tap `Systemless hosts` and reboot.
 
 ### Busybox
