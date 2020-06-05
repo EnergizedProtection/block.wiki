@@ -2,6 +2,8 @@ We build different formats for each pack and extension. Our packs should serve a
 
 ## Device and OS-Specific Installation Guide
  - [Windows](Windows)*
+   - [HostsMan](Windows#hostsman)
+   - [SwitchHosts](Windows#swicthhosts)
  - [macOS](macOS)
  - [Linux](Linux)
  - [Android](Android)
