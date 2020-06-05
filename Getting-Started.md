@@ -25,12 +25,3 @@ You will find more info about all our packs and extensions in our always up-to-d
 
 # Sources
 We have all the sources info with link to home, raw filter, license and active source we use after filtering. You may head to the [sources](https://github.com/EnergizedProtection/block#sources) to know more. Updated sources from the listed locations are always merged and included.
-
-# Installation
-We build different formats for each and every pack and extension. Our packs should serve all the devices, regardless of OS. You can use any practical way you want, to use Energized Protection on your devices if you know what you are doing. But if you are clueless, here are few OS-specific installation guides.
- - [Windows]()
- - [macOS]()
- - [Linux]()
- - [Android]()
- - [iOS]()
- - [Others]()
