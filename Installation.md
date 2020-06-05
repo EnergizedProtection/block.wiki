@@ -7,6 +7,8 @@ We build different formats for each pack and extension. Our packs should serve a
  - [macOS](macOS)
  - [Linux](Linux)
  - [Android](Android)
+    - [Non-Root](Android#non-root)
+    - [Root](Android#root)
  - [iOS](iOS)
  - [Others](Others)
 
