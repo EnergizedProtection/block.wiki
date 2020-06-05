@@ -5,7 +5,7 @@
   - [Configuration](Configuration)
     - [Windows](Configuration#windows)
     - [Magisk](Configuration#magisk)
-  - [Installation](Installation)
+  - [Installation & Usage](Installation)
     - [Windows](Windows)
     - [~~macOS~~]()
     - [~~Linux~~]()
