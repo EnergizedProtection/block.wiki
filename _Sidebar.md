@@ -26,4 +26,7 @@
   - [~~Building from sources~~]()
 - [~~Meet the Team~~]()
 - [~~F.A.Q~~]()
+  - [~~General Questions~~]()
+  - [~~Known Issues~~]()
+  - [~~Troubleshooting~~]()
 - [~~Planned Features~~]()
