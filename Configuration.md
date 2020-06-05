@@ -1,4 +1,3 @@
-# Setup 
 There are few prerequisites on OS specific setup. You must need to setup them properly to use our services without any issue.
 
 ## Windows
