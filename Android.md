@@ -1,6 +1,6 @@
 > Make sure to enable systemless hosts in Magisk manager if you are using root method. Magisk Module users must follow the guide [here](Configuration).
 
-Our services can run both on rooted and non-rooted android devices. Just follow the installation guide to setup them properly on your android device.
+Our services can be run both on rooted and non-rooted android devices. Just follow the installation guide to setup them properly on your android device.
 
 # NON-ROOT
 ## Download Application
